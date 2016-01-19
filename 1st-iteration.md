@@ -12,3 +12,4 @@ trips available close to the given time.
 
 * Availability: The system should be available 99% of the time
 * Response Time: Response time should be under 2 sec 95% of the time
+* Platform Independence: The system should work in Windows and Linux platforms
