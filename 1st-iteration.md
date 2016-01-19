@@ -6,4 +6,5 @@
 trips available close to the given time.
 * If journey with the requested date is unavailable due to no connections with less than 4 trips, a message " No trip available" should be shown.
 * If the last trip between the source and destination for the particular date is before the time requested by the user, a message " No more trip available for the requested date" should be shown.
+* If multiple trips matching the user inputs are available, a trip that takes least commuting time and a trip that takes least amount of stops should be shown
  
