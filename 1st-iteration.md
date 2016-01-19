@@ -5,5 +5,5 @@
 * When the users provide source, destination,date and time, they should be provided a list of
 trips available close to the given time.
 * If journey with the requested date is unavailable due to no connections with less than 4 trips, a message " No trip available" should be shown.
-* If the last trip between the source and destination for the particular date is before the time requested by the user, a message " No trip available today" should be shown.
+* If the last trip between the source and destination for the particular date is before the time requested by the user, a message " No more trip available for the requested date" should be shown.
  
