@@ -1,9 +1,9 @@
 # **Functional requirements:**
 
-*End users must be able to input any source stop, destination stop of their choice.
-*End users must be able to input any date and time of travel of their choice.
-*When the users provide source, destination,date and time, they should be provided a list of
+* End users must be able to input any source stop, destination stop of their choice.
+* End users must be able to input any date and time of travel of their choice.
+* When the users provide source, destination,date and time, they should be provided a list of
 trips available close tot the given time.
-*If journey with the requested date is unavailable due to no connections with less than 4 trips, a message " No trip available" should be shown.
-*If the last trip between the source and destination is before the time requested by the user, a message " No trip available today" should be shown.
+* If journey with the requested date is unavailable due to no connections with less than 4 trips, a message " No trip available" should be shown.
+* If the last trip between the source and destination is before the time requested by the user, a message " No trip available today" should be shown.
  
